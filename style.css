@@ -1,0 +1,238 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  text-align: center;
+}
+
+header {
+  background: #111;
+  color: white;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.head {
+  background: #f0f0f0;
+  padding: 40px 20px;
+}
+
+.nav .active:hover{
+    text-decoration: underline;
+    font-size: large;
+    font-style: italic;
+} 
+
+.head h2 {
+  margin-bottom: 10px;
+}
+
+.head button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.head button:hover {
+  background: #333;
+}
+
+.products {
+  padding: 30px 10px;
+}
+
+.product {
+  display: inline-block;
+  width: 220px;
+  background: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.product button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.product-video {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fff;
+}
+.product-video video {
+  width: 90%;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.product button:hover {
+  background: #333;
+}
+.product-img {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.product-img img {
+  width: 100%;
+  border-radius: 6px;
+  transition: opacity 0.4s ease;
+}
+
+.product-img .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+.product-img .hover-image{
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.product-img:hover .main-image {
+  opacity: 0;
+}
+
+.product-img:hover .hover-image {
+  opacity: 1;
+}
+.gift {
+  width: 100%;
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.gift img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.Aeons{
+  width: 100%;
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.Aeons img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.Last{
+  width: 100%;
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.Last img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.Banner{
+  width: 100%;
+  overflow: hidden;
+  margin: 40px 0;
+}
+.Banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.reviews {
+  background: #f9f9f9;
+  padding: 40px 20px;
+}
+
+.reviews h2 {
+  margin-bottom: 20px;
+}
+
+.review-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.review-boxes {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 10px;
+  scrollbar-width: none;
+}
+
+
+
+.review {
+  background: white;
+  min-width: 220px;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.review p {
+  font-style: italic;
+  color: #333;
+}
+
+.review h4 {
+  margin-top: 10px;
+  color: #555;
+}
+
+.nav-btn {
+  background: #111;
+  color: white;
+  border: none;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 5px;
+}
+.services {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+footer {
+  background: #111;
+  color: white;
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+    
